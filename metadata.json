@@ -1,0 +1,6 @@
+{
+  "name": "LiveStream Music Player with Localized Charts",
+  "description": "A high-fidelity music streaming application styled after Spotify featuring tracks from Sabrina Carpenter, Alka Yagnik, The Rish, The Weeknd, and Taylor Swift. Complete with localized global charts, interactive audio visualizer, synched lyrics, and offline library caching support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
